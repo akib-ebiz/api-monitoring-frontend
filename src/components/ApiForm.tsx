@@ -30,6 +30,7 @@ const ApiForm: React.FC = () => {
       setMessage(`❌ Failed to add API: ${error.response?.data?.message || error.message}`);
     } finally {
       setLoading(false);
+      // console.log("API added:", { name, url, interval });
     }
   };
 
